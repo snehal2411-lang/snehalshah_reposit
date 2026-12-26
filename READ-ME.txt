@@ -1,0 +1,20 @@
+Jain Jewellers for iPhone and iPad
+
+What you need
+1. A Mac with Xcode 16 or newer (free from the Mac App Store).
+2. An Apple Developer Program membership in the shop's name. Apple charges a yearly fee.
+
+Put it on your iPhone
+1. Open JainJewellers.xcodeproj.
+2. Click JainJewellers at the top left, then Signing & Capabilities, and choose your Team.
+3. Connect the iPhone, choose it at the top, and press Run.
+
+Put it on the App Store
+1. In Xcode choose Product, then Archive, then Distribute App.
+2. In App Store Connect add screenshots, the description and the privacy page:
+   https://jainjewellers.online/page/privacy
+3. In App Privacy, say that name, phone number, email, address and purchase history are collected
+   to handle orders, and are linked to the customer. Camera pictures are not collected.
+4. Give Apple's reviewer a test customer account, and send it for review.
+
+The app shows the live store, so products, prices and offers change without an app update.
